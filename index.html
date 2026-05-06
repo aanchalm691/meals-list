@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Meals Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <h1>Meals Explorer</h1>
+    <p>Discover delicious recipes from around the world</p>
+  </header>
+
+  <!-- Search + Filter -->
+  <section class="controls">
+    <input type="text" id="searchInput" placeholder="Search meals..." />
+  </section>
+
+  <!-- Meals Grid -->
+  <main id="mealsContainer" class="meals-grid"></main>
+
+  <!-- Loader -->
+  <div id="loader" class="loader">Loading...</div>
+
+  <!-- Modal -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
