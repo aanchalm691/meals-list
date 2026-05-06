@@ -1,6 +1,6 @@
 # Meals List App
 
-A responsive frontend application that fetches and displays meal data from a public API. This project focuses on building real-world skills like API integration, dynamic UI rendering, and structured data handling.
+A frontend application that fetches and displays meal data from a public API. This project focuses on building real-world skills like API integration, dynamic UI rendering, and structured data handling.
 
 Live Demo: [https://meals-list-coral.vercel.app/](https://meals-list-coral.vercel.app/)
 
@@ -32,7 +32,6 @@ Goal: Learn how to fetch, manage, and display API data effectively in a real-wor
 * Fetch meal data from a public API
 * Display meals in a structured card layout
 * Dynamic rendering using JavaScript
-* Responsive design for different screen sizes
 * Error handling for API failures
 * Clean and readable UI
 
@@ -47,7 +46,7 @@ This assignment helped me strengthen the following concepts:
 * Data Handling: Parsing and displaying structured API responses
 * DOM Manipulation: Dynamically rendering UI components
 * Error Handling: Handling API errors and edge cases
-* UI Development: Building responsive and user-friendly layouts
+* UI Development: Building user-friendly layouts
 * Code Organization: Maintaining separation of concerns (HTML, CSS, JS)
 * Deployment: Hosting applications using Vercel
 
